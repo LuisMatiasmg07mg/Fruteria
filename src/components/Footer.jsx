@@ -11,7 +11,7 @@ export default function Footer() {
         }}>
             <div className="container">
                 <h3 style={{ color: 'white', marginBottom: '10px' }}>La Frutería</h3>
-                <p style={{ opacity: 0.8 }}>© 2026 Calidad y Frescura garantizada.</p>
+                <p style={{ opacity: 0.8 }}>© 2026 Calidad y Frescura garantizada. Creada por LMMG.</p>
             </div>
         </footer>
     );
