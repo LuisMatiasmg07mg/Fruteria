@@ -1,18 +1,13 @@
-import React from 'react';
-
 export default function Footer() {
-    return (
-        <footer style={{
-            background: 'var(--color-primary)',
-            color: 'white',
-            padding: '40px 0',
-            marginTop: 'auto',
-            textAlign: 'center'
-        }}>
-            <div className="container">
-                <h3 style={{ color: 'white', marginBottom: '10px' }}>La Frutería</h3>
-                <p style={{ opacity: 0.8 }}>© 2026 Calidad y Frescura garantizada. Creada por LMMG.</p>
-            </div>
-        </footer>
-    );
+  return (
+    <footer className="footer">
+      <div className="container footer-inner">
+        <div>
+          <p className="footer-logo"><span>La</span> Frutería</p>
+          <p className="footer-text">Frutas y verduras seleccionadas cada día.</p>
+        </div>
+        <p className="footer-text">© {new Date().getFullYear()} La Frutería · Sitio por LMMG</p>
+      </div>
+    </footer>
+  );
 }

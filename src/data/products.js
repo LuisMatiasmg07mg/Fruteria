@@ -5,7 +5,7 @@ export const products = [
     category: "Frutas",
     price: 1800,
     unit: "kg",
-    image: "/images/apple.png",
+    image: "/images/apple.webp",
     description: "Crujientes, dulces y jugosas. Perfectas para un snack saludable."
   },
   {
@@ -14,7 +14,7 @@ export const products = [
     category: "Frutas",
     price: 1200,
     unit: "kg",
-    image: "/images/banana.png",
+    image: "/images/banana.webp",
     description: "Bananas ricas en potasio, punto de maduración perfecto."
   },
   {
@@ -23,7 +23,7 @@ export const products = [
     category: "Frutas",
     price: 1500,
     unit: "kg",
-    image: "/images/orange.png",
+    image: "/images/orange.webp",
     description: "Naranjas dulces y con mucho jugo. Ideales para el desayuno."
   },
   {
@@ -32,7 +32,7 @@ export const products = [
     category: "Frutas",
     price: 2500,
     unit: "un",
-    image: "/images/melon.png",
+    image: "/images/melon.webp",
     description: "Dulce y aromático melón, seleccionado en su punto exacto."
   },
   {
@@ -41,7 +41,7 @@ export const products = [
     category: "Verduras",
     price: 1000,
     unit: "un",
-    image: "/images/lettuce.png",
+    image: "/images/lettuce.webp",
     description: "Fresca, lavada y lista para comer. Hojas tiernas y crujientes."
   },
   {
@@ -50,7 +50,7 @@ export const products = [
     category: "Verduras",
     price: 1600,
     unit: "kg",
-    image: "/images/tomato.png",
+    image: "/images/tomato.webp",
     description: "El verdadero sabor a tomate. Jugoso y lleno de color."
   }
 ];
